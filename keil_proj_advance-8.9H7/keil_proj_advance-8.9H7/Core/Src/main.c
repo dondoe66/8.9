@@ -24,7 +24,7 @@
 /* USER CODE BEGIN Includes */
 #include "led.h"
 #include "buzzer.h"
-
+#include "led_water_flow.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -114,7 +114,7 @@ int main(void)
     led_off(0U);
     HAL_Delay(250U);*/
     
-    flow_leds_run();
+    led_water_flow();
   }
   /* USER CODE END 3 */
 }
