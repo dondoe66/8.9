@@ -1,6 +1,6 @@
 #include "led_water_flow.h"
 
-static void led_water_flow(void)
+void led_water_flow(void)
 {
     led_blink flow_steps[4] = {
         {0U, 250U, 250U},
