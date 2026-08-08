@@ -11,6 +11,9 @@ typedef struct {
     unsigned int off_time;
 } led_blink_t;
     void led_water_flow(void);
+    void led_water_flow_single(void);
+    void led_water_flow_double(void);
+    void led_water_flow_all(void);
 
 #ifdef __cplusplus
 

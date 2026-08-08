@@ -24,7 +24,7 @@
 /* USER CODE BEGIN Includes */
 
 #include "buzzer.h"
-#include "led_water_flow.h"
+#include "led_flow_state.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -68,7 +68,7 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-
+  int get_signal = 1;
   /* USER CODE END 1 */
 
   /* MPU Configuration--------------------------------------------------------*/
@@ -114,7 +114,7 @@ int main(void)
     led_off(0U);
     HAL_Delay(250U);*/
     
-    led_water_flow();
+    led_state_machine();
   }
   /* USER CODE END 3 */
 }
