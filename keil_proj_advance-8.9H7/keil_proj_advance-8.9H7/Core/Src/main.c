@@ -57,7 +57,7 @@ static void MPU_Config(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-
+int get_signal = 1;
 /* USER CODE END 0 */
 
 /**
@@ -68,7 +68,7 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-  int get_signal = 1;
+  
   /* USER CODE END 1 */
 
   /* MPU Configuration--------------------------------------------------------*/
