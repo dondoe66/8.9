@@ -2,12 +2,6 @@
 #include "led_blink.h"
 
 
-typedef struct {
-    unsigned int led_index;
-    unsigned int on_time;
-    unsigned int off_time;
-} led_blink_t;
-
 
 void led_water_flow(void)
 {
