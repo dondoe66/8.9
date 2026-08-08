@@ -1,4 +1,4 @@
-#include "led.c"
+#include "led.h"
 #include "led_blink.h"
 
 void led_blink(led_blink_t *param)
