@@ -10,7 +10,7 @@ typedef struct
     uint16_t off_time;
 } led_blink_t;
 
-void led_blink(led_blink_t *param);
+void blink(led_blink_t *param);
 
 
 #endif /* LED_WATER_FLOW_H */

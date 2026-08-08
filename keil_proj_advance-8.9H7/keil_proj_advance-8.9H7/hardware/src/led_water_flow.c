@@ -14,6 +14,6 @@ void led_water_flow(void)
 
     for (int i = 0; i < 4; i++)
     {
-        led_blink(&flow_steps[i]);
+        blink(&flow_steps[i]);
     }
 }
