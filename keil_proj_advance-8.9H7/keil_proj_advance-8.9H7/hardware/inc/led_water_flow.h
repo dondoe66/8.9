@@ -5,15 +5,11 @@
 extern "C"
 {
 #endif
-#include "led.h"
-
-    typedef struct
-    {
-      uint8_t  led_num;
-      uint16_t on_time;
-      uint16_t off_time;
-    } led_blink;
-
+typedef struct {
+    unsigned int led_index;
+    unsigned int on_time;
+    unsigned int off_time;
+} led_blink_t;
     void led_water_flow(void);
 
 #ifdef __cplusplus
