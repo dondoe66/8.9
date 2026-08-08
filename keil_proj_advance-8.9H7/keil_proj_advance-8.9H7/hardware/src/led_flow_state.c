@@ -3,13 +3,13 @@
 
 
 
-extern int get_signal(void);
+extern int get_signal;
 
 static flow_mode_t mode;
 
 void flow_state_machine(void)
 {
-    int value = get_signal();
+    int value = get_signal;
     switch (value) 
     {
         case 0:

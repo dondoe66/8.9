@@ -444,6 +444,11 @@
               <FileType>1</FileType>
               <FilePath>..\hardware\src\led_blink.c</FilePath>
             </File>
+            <File>
+              <FileName>led_flow_state.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\hardware\src\led_flow_state.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>

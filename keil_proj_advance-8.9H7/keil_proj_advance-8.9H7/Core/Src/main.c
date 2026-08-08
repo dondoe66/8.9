@@ -114,7 +114,7 @@ int main(void)
     led_off(0U);
     HAL_Delay(250U);*/
     
-    led_state_machine();
+    flow_state_machine();
   }
   /* USER CODE END 3 */
 }
