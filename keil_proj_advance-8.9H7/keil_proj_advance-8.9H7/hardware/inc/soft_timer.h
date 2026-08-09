@@ -18,14 +18,8 @@ typedef struct
 } soft_timer_t;
 
 
-/*
- * 启动一次定时
- *
- * 注意：
- * 这是单次触发定时器。
- * 到期后不会自动重新启动，
- * 必须再次调用 timer_start()
- */
+/*动一次定时,这是单次触发定时器。到期后必须再次调用 timer_start()*/
+
 void timer_start(soft_timer_t *timer, uint32_t ms);
 
 

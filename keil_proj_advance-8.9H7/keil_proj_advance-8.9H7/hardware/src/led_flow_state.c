@@ -1,7 +1,7 @@
 #include "led_flow_state.h"
 #include "led_water_flow.h"
 #include "soft_timer.h"
-
+#include "led.h"
 
 extern int get_signal;
 
@@ -38,6 +38,7 @@ void flow_state_machine(void)
     {
         case IDLE:
             led_water_flow_all_off();
+            break;
         case FLOW_SINGLE:
             led_water_flow_single();
             break;
@@ -60,19 +61,19 @@ void flow_state_update(void)
     switch (get_signal)
     {
         case 0:
-            mode = IDLE;
+            new_mode = IDLE;
             break;
         case 1:
-            mode = FLOW_SINGLE;
+            new_mode = FLOW_SINGLE;
             break;
         case 2:
-            mode = FLOW_DOUBLE;
+            new_mode = FLOW_DOUBLE;
             break;
         case 3:
-            mode = FLOW_ALL;
+            new_mode = FLOW_ALL;
             break;
         default:
-            mode = IDLE;
+            new_mode = IDLE;
             break;
     }
     
@@ -82,15 +83,11 @@ void flow_state_update(void)
         timer.running = 1;
     }
     
-        if (mode = IDLE)
-        {
-            led_water_flow_all_off();
-        }
     
-
     switch (mode)
     {
         case IDLE:
+            led_water_flow_all_off();
             break;
 
         case FLOW_SINGLE:
@@ -139,7 +136,7 @@ void flow_state_update(void)
                     led_on(step+1);
                 }
 
-                time_start(&timer,250);
+                timer_start(&timer,250);
 
             }
 
@@ -168,7 +165,8 @@ void flow_state_update(void)
 
                     step = 0;
                     }
-
+                timer_start(&timer,250);
+             }
             break;
         default:
             break;
