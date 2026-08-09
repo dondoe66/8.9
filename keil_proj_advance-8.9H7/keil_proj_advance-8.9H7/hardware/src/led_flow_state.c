@@ -78,16 +78,20 @@ void flow_state_update(void)
     }
     
     if (new_mode != mode)    /*信号变化立即切换*/
-    {mode = new_mode;
+    {   
+        mode = new_mode;
         step = 0;
-        timer.running = 1;
+        timer_start(&timer,0);  //将timer.period设为0;使timer_expired()延迟为零，输出为真，即立即行动
     }
     
+        if(mode==IDLE)
+        {
+        led_water_flow_all_off();
+        }
     
     switch (mode)
     {
         case IDLE:
-            led_water_flow_all_off();
             break;
 
         case FLOW_SINGLE:

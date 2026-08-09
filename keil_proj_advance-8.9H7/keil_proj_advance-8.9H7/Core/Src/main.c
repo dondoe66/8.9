@@ -22,7 +22,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "buzzer_state.h"
 #include "buzzer.h"
 #include "led_flow_state.h"
 /* USER CODE END Includes */
@@ -57,7 +57,7 @@ static void MPU_Config(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-int get_signal =1;
+int get_signal =3;
 /* USER CODE END 0 */
 
 /**
@@ -113,8 +113,9 @@ int main(void)
     HAL_Delay(250U);
     led_off(0U);
     HAL_Delay(250U);*/
-    
+  
     flow_state_update();
+    buzzer_update(get_signal);
   }
   /* USER CODE END 3 */
 }
