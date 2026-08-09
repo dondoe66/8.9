@@ -5,6 +5,8 @@
 extern "C"
 {
 #endif
+
+
 typedef struct {
     unsigned int led_index;
     unsigned int on_time;
@@ -15,8 +17,10 @@ typedef struct {
     void led_water_flow_double(void);
     void led_water_flow_all(void);
 
-#ifdef __cplusplus
+    void led_water_flow_all_off(void);
+    void led_water_flow_all_on(void);
 
+#ifdef __cplusplus
 }
 #endif
 

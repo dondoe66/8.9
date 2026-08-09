@@ -65,3 +65,19 @@ void led_water_flow_all(void)
     }
     HAL_Delay(500);
 }
+
+void led_water_flow_all_off(void)
+{
+    for(int i=0;i<4;i++)
+    {
+        led_off;
+    }
+}
+
+void led_water_flow_all_on(void)
+{
+    for(int i=0;i<4;i++)
+    {
+        led_on(i);
+    }
+}
